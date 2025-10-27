@@ -1,0 +1,52 @@
+{
+    /* 编辑器设置 */
+    "editor.fontSize": 20,
+    "editor.fontFamily": "JetBrains Mono",
+    "editor.letterSpacing": 0.6,
+    "editor.mouseWheelZoom": true ,
+    "editor.inlayHints.enabled": "off",  // 关闭函数参数内嵌
+    "editor.rulers": [80],
+    "editor.wordWrap": "on",
+    "editor.wordWrapColumn": 80,
+    "editor.bracketPairColorization.enabled": true,
+
+    "terminal.integrated.fontFamily": "JetBrains Mono",
+    "terminal.integrated.letterSpacing": 1,
+
+
+    /* .clangd 配置 */
+    "clangd.arguments": [
+        "--background-index",
+        // "--compile-commands-dir=/home/yz/workspace/FOS/FOS-System/linux-kernel/linux-xlnx-xlnx_rebase_v5.4_2020.2",
+        "--query-driver=/home/yz/opt/petalinux/2020.2/sysroots/x86_64-petalinux-linux/usr/bin/arm-xilinx-linux-gnueabi/arm-xilinx-linux-gnueabi-gcc"
+    ],
+    "clangd.path": "/usr/bin/clangd",
+    "workbench.colorTheme": "Default Light Modern",
+    "files.associations": {
+        "stdlib.h": "c",
+        "temperature-service.h": "c",
+        "errno.h": "c",
+        "inet.h": "c",
+        "tcp-server.h": "c",
+        "typeinfo": "c",
+        "module.h": "c",
+        "string.h": "c",
+        "ms5614.h": "c",
+        "collect-hal.h": "c",
+        "poll.h": "c",
+        "stdio.h": "c",
+        "stdint.h": "c",
+        "limits": "c",
+        "interrupt-hal.h": "c",
+        "memory-controller.h": "c",
+        "master-packet.h": "c",
+        "endian.h": "c",
+        "types.h": "c",
+        "unistd.h": "c",
+        "stdbool.h": "c",
+        "mman.h": "c",
+        "fcntl.h": "c",
+        "time.h": "c",
+        "netdb.h": "c"
+    },
+}

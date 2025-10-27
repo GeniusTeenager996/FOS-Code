@@ -1,0 +1,47 @@
+#include <dt-bindings/gpio/gpio.h>
+#include <dt-bindings/interrupt-controller/irq.h>
+#include <dt-bindings/input/linux-event-codes.h>
+
+/ {
+    setCollectParameterChannel {
+        label = "setCollectParameterChannel";
+        compatible = "Anjiang,ps-pl-channel";
+        gpios = <&axi_gpio_0 0 0 GPIO_ACTIVE_HIGH>;
+    };
+
+    startCollectDataChannel {
+        label = "startCollectDataChannel";
+        compatible = "Anjiang,ps-pl-channel";
+        gpios = <&axi_gpio_0 1 0 GPIO_ACTIVE_HIGH>;
+    };
+    
+    
+    stopCollectDataChannel {
+        label = "stopCollectDataChannel";
+        compatible = "Anjiang,ps-pl-channel";
+        gpios = <&axi_gpio_0 2 0 GPIO_ACTIVE_HIGH>;
+    };
+
+    getCollectDataChannel {
+        label = "getCollectDataChannel";
+        compatible = "Anjiang,ps-pl-channel";
+        gpios = <&axi_gpio_0 3 0 GPIO_ACTIVE_HIGH>;
+
+        interrupt-parent = <&axi_gpio_0>;
+        interrupts = <3 IRQ_TYPE_EDGE_RISING>;
+    };
+
+};
+
+&spi0 {
+    #address-cells = <1>;
+    #size-cells = <0>;
+    ms5614@0 {
+        //compatible = "relmon,ms5614";
+        compatible = "spidev";
+        spi-max-frequency = <20000000>;
+        reg = <0>;
+
+        spi-cpol;
+    };
+};

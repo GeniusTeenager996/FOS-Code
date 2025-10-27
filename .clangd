@@ -1,0 +1,18 @@
+CompileFlags:
+    Add:
+        [                        
+            -I, "/home/yz/workspace/Library/Log", 
+
+            -I, "/home/yz/workspace/FOS/FOS-Code/HAL/Interrupt",
+            -I, "/home/yz/workspace/FOS/FOS-Code/Memory/Memory-Controller",
+            -I, "/home/yz/workspace/FOS/FOS-Code/Model/FPGA-Command/FPGA-Command-Packet",
+            -I, "/home/yz/workspace/FOS/FOS-Code/TCP/Server",
+            -I, "/home/yz/workspace/FOS/FOS-Code/TCP/Client",
+            
+            -I, "/home/yz/workspace/FOS/FOS-Code/Model/Master-Packet",
+            -I, "/home/yz/workspace/FOS/FOS-Code/HAL/Collect",
+            
+            -I, "/home/yz/workspace/FOS/FOS-Code/Model/MS5614",
+
+            -I, "/home/yz/workspace/FOS/FOS-Code/Service/Temperature-Service",
+        ]
